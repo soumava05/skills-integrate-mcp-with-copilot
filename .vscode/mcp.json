@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"my-mcp-server-f6c5c6b0": {
+			"url": "https://api.githubcopilot.com/mcp/",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
